@@ -15,6 +15,8 @@
 - 글 작성은 [블로그 관련 설정](https://github.com/woowacourse/javable/wiki/%EB%B8%94%EB%A1%9C%EA%B7%B8-%EA%B4%80%EB%A0%A8-%EC%84%A4%EC%A0%95) 문서를 참고하기
 - pull request를 보낼 때 master 브랜치로 보내기
 - merge 후 개인별 브랜치 삭제
+- 몇 기인지 닉네임 앞에 써준다
+    - 예) 3기_파노
 
 ### 리뷰 요청
 - 매칭된 리뷰어에게 슬랙으로 리뷰 요청을 한다.(지금은 수동이지만 언젠간 자동화를...)
